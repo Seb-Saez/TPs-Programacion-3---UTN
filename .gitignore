@@ -1,0 +1,47 @@
+# -----------------------------
+# Java / Compilación
+# -----------------------------
+*.class
+*.jar
+*.war
+*.ear
+
+# Carpetas de compilación
+/build/
+/out/
+
+# Archivos temporales
+*.log
+*.tmp
+*.swp
+
+# -----------------------------
+# IntelliJ IDEA
+# -----------------------------
+/.idea/
+/*.iml
+*.iws
+/out/
+# Carpetas de configuración de usuario
+*.ipr
+
+# -----------------------------
+# Gradle
+# -----------------------------
+/.gradle/
+/gradle-app.setting
+!gradle/wrapper/gradle-wrapper.jar
+
+
+# -----------------------------
+# Sistema operativo
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Otros
+# -----------------------------
+*.bak
+*.orig
+*.rej
